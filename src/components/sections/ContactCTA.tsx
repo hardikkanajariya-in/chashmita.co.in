@@ -93,13 +93,13 @@ export function ContactCTA() {
                         Phone Enquiries
                       </span>
                       <div className="mt-0.5 flex flex-wrap gap-x-3">
-                        {contact.phoneDisplay.map((p) => (
+                        {contact.officePhones.map((phone) => (
                           <a
-                            key={p}
-                            href={`tel:${p.replace(/\s|\+/g, "")}`}
+                            key={phone.href}
+                            href={phone.href}
                             className="font-outlier text-paper/90 underline decoration-paper/30 underline-offset-[0.2em] transition-[color,text-decoration-color] duration-[var(--dur-short)] hover:text-paper hover:decoration-accent"
                           >
-                            {p}
+                            {phone.display}
                           </a>
                         ))}
                       </div>

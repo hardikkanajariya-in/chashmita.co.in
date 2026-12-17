@@ -4,9 +4,8 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { headerNav, isNavGroup } from "@/data/navigation";
-import { site, asset } from "@/lib/site";
+import { site, asset, contact } from "@/lib/site";
 import { cn } from "@/lib/cn";
-import { ButtonLink } from "@/components/ui/ButtonLink";
 import Image from "next/image";
 
 export function Header() {
@@ -87,6 +86,16 @@ export function Header() {
 
   return (
     <header className="nav-slab sticky top-0 z-[var(--z-sticky-nav)]">
+      <div className="border-b border-rule bg-paper-2">
+        <div className="container flex flex-wrap items-center gap-x-5 gap-y-1 py-1.5 text-xs">
+          <span className="inline-flex flex-wrap gap-x-2">
+            Office {contact.officePhones.map((phone) => (
+              <a key={phone.href} href={phone.href}>{phone.display}</a>
+            ))}
+          </span>
+          {contact.emails.map((email) => <a key={email} href={`mailto:${email}`}>{email}</a>)}
+        </div>
+      </div>
       <div className="container flex items-center justify-between gap-4 py-3">
         {/* Brand Logo & Name */}
         <Link
@@ -95,16 +104,16 @@ export function Header() {
           className="flex min-w-0 items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-focus)]"
         >
           <Image
-            src={asset("logo.png")}
-            alt={site.name}
-            width={48}
-            height={28}
-            className="h-7 w-auto shrink-0"
+            src={asset("cepl-logo.jpg")}
+            alt=""
+            width={72}
+            height={49}
+            className="h-10 w-auto shrink-0"
             priority
           />
           <span className="flex min-w-0 flex-col">
-            <span className="truncate font-display text-sm font-bold text-ink sm:text-base">
-              {site.shortName}
+            <span className="font-display text-base font-bold text-ink sm:text-base">
+              {site.name}
             </span>
             <span className="truncate font-outlier text-[11px] text-muted sm:text-xs">
               Est. {site.established}
@@ -115,7 +124,7 @@ export function Header() {
         {/* Desktop Navigation */}
         <nav
           ref={navRef}
-          className="hidden items-center gap-1 md:flex lg:gap-2"
+          className="hidden items-center gap-1 lg:flex lg:gap-2"
           aria-label="Primary"
         >
           {headerNav.map((item) => {
@@ -237,10 +246,7 @@ export function Header() {
         </nav>
 
         {/* Action Controls & Mobile Hamburger Toggle */}
-        <div className="flex items-center gap-2 sm:gap-3">
-          <ButtonLink href="/contact/" variant="primary" className="text-xs sm:text-sm px-4 py-2 sm:px-6 sm:py-2.5">
-            Enquire
-          </ButtonLink>
+        <div className="flex items-center lg:hidden">
 
           {/* Mobile Hamburger Button */}
           <button
@@ -248,7 +254,7 @@ export function Header() {
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             aria-expanded={mobileMenuOpen}
             aria-label="Toggle navigation menu"
-            className="flex h-9 w-9 items-center justify-center border border-ink bg-paper text-ink transition-colors hover:bg-paper-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] md:hidden"
+            className="flex h-9 w-9 items-center justify-center border border-ink bg-paper text-ink transition-colors hover:bg-paper-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] lg:hidden"
           >
             {mobileMenuOpen ? (
               // Close (X) icon
@@ -287,151 +293,23 @@ export function Header() {
 
       {/* Full-Width Mobile Navigation Drawer */}
       {mobileMenuOpen ? (
-        <div className="border-t border-ink bg-paper shadow-2xl animate-in fade-in slide-in-from-top-2 duration-150 md:hidden max-h-[calc(100vh-60px)] overflow-y-auto">
-          <div className="container py-6 space-y-6">
-            {/* Quick Home Link */}
-            <div>
-              <Link
-                href="/"
-                onClick={() => setMobileMenuOpen(false)}
-                className={cn(
-                  "block py-2 text-base font-display font-bold border-b border-rule/50",
-                  pathname === "/" ? "text-accent" : "text-ink",
-                )}
-              >
-                Home
+        <div className="border-t border-ink bg-paper shadow-2xl animate-in fade-in slide-in-from-top-2 duration-150 lg:hidden max-h-[calc(100dvh-112px)] overflow-y-auto">
+          <nav aria-label="Mobile navigation" className="container space-y-3 py-5">
+            {headerNav.map((item) => isNavGroup(item) ? (
+              <div key={item.label} className="border-y border-rule py-2">
+                <p className="font-semibold">{item.label}</p>
+                {item.children.map((child) => (
+                  <Link key={child.href} href={child.href} className="block py-2 pl-4" onClick={() => setMobileMenuOpen(false)}>
+                    {child.label}
+                  </Link>
+                ))}
+              </div>
+            ) : (
+              <Link key={item.href} href={item.href} className="block py-2 font-semibold" onClick={() => setMobileMenuOpen(false)}>
+                {item.label}
               </Link>
-            </div>
-
-            {/* Company Section */}
-            <div>
-              <span className="font-outlier text-[11px] font-bold uppercase tracking-widest text-accent">
-                Company
-              </span>
-              <div className="mt-2 grid grid-cols-2 gap-2">
-                <Link
-                  href="/about/"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "border border-rule bg-plate p-2.5 text-xs font-semibold text-ink",
-                    pathname.startsWith("/about/") && "border-accent bg-paper-2",
-                  )}
-                >
-                  About Us
-                </Link>
-                <Link
-                  href="/certifications/"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "border border-rule bg-plate p-2.5 text-xs font-semibold text-ink",
-                    pathname.startsWith("/certifications/") && "border-accent bg-paper-2",
-                  )}
-                >
-                  ISO & Awards
-                </Link>
-                <Link
-                  href="/financials/"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "border border-rule bg-plate p-2.5 text-xs font-semibold text-ink",
-                    pathname.startsWith("/financials/") && "border-accent bg-paper-2",
-                  )}
-                >
-                  Financials
-                </Link>
-                <Link
-                  href="/careers/"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "border border-rule bg-plate p-2.5 text-xs font-semibold text-ink",
-                    pathname.startsWith("/careers/") && "border-accent bg-paper-2",
-                  )}
-                >
-                  Careers
-                </Link>
-              </div>
-            </div>
-
-            {/* Capabilities Section */}
-            <div>
-              <span className="font-outlier text-[11px] font-bold uppercase tracking-widest text-accent">
-                Capabilities & Work
-              </span>
-              <div className="mt-2 grid grid-cols-3 gap-2">
-                <Link
-                  href="/services/"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "border border-rule bg-plate p-2.5 text-xs font-semibold text-ink text-center",
-                    pathname.startsWith("/services/") && "border-accent bg-paper-2",
-                  )}
-                >
-                  Services
-                </Link>
-                <Link
-                  href="/industries/"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "border border-rule bg-plate p-2.5 text-xs font-semibold text-ink text-center",
-                    pathname.startsWith("/industries/") && "border-accent bg-paper-2",
-                  )}
-                >
-                  Industries
-                </Link>
-                <Link
-                  href="/projects/"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "border border-rule bg-plate p-2.5 text-xs font-semibold text-ink text-center",
-                    pathname.startsWith("/projects/") && "border-accent bg-paper-2",
-                  )}
-                >
-                  Projects
-                </Link>
-              </div>
-            </div>
-
-            {/* Partners Section */}
-            <div>
-              <span className="font-outlier text-[11px] font-bold uppercase tracking-widest text-accent">
-                Partners & Associations
-              </span>
-              <div className="mt-2 grid grid-cols-2 gap-2">
-                <Link
-                  href="/principals/"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "border border-rule bg-plate p-2.5 text-xs font-semibold text-ink",
-                    pathname.startsWith("/principals/") && "border-accent bg-paper-2",
-                  )}
-                >
-                  Our Principals
-                </Link>
-                <Link
-                  href="/clients/"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "border border-rule bg-plate p-2.5 text-xs font-semibold text-ink",
-                    pathname.startsWith("/clients/") && "border-accent bg-paper-2",
-                  )}
-                >
-                  Customers & List
-                </Link>
-              </div>
-            </div>
-
-            {/* Bottom Contact / Direct Help */}
-            <div className="pt-2 border-t border-rule/60">
-              <Link
-                href="/contact/"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-between border border-ink bg-ink px-4 py-3 text-xs font-outlier font-semibold uppercase tracking-wider text-paper"
-              >
-                <span>Direct Contact Desk</span>
-                <span>→</span>
-              </Link>
-            </div>
-          </div>
+            ))}
+          </nav>
         </div>
       ) : null}
     </header>

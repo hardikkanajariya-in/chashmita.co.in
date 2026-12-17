@@ -1,0 +1,58 @@
+{
+  "introduction": [
+    "Chashmita Engineers Pvt. Ltd. is an established engineering and system integration company delivering industrial communication, security, electrical and lighting solutions.",
+    "From design and engineering to supply, installation, testing and commissioning, we provide integrated solutions for industrial projects."
+  ],
+  "services": [
+    {
+      "title": "Design & Engineering",
+      "detail": "Technical evaluation, system design, drawings and engineering documentation."
+    },
+    {
+      "title": "Project Planning",
+      "detail": "Planning, resource coordination, scheduling and execution management."
+    },
+    {
+      "title": "Procurement & Supply",
+      "detail": "Equipment sourcing, OEM coordination and supply management."
+    },
+    {
+      "title": "Installation & Erection",
+      "detail": "Site installation, cabling, equipment mounting and integration."
+    },
+    {
+      "title": "Testing & Commissioning",
+      "detail": "Functional testing, performance checks and system handover."
+    },
+    {
+      "title": "AMC & Maintenance",
+      "detail": "Preventive maintenance, breakdown support and service contracts."
+    }
+  ],
+  "method": [
+    {
+      "title": "Understand",
+      "detail": "Study client requirements, project specifications and site conditions."
+    },
+    {
+      "title": "Engineer",
+      "detail": "Prepare technical solutions, system architecture and engineering documents."
+    },
+    {
+      "title": "Procure",
+      "detail": "Coordinate with OEMs, vendors and suppliers for equipment and materials."
+    },
+    {
+      "title": "Execute",
+      "detail": "Carry out supply, installation, cabling and integration."
+    },
+    {
+      "title": "Commission",
+      "detail": "Conduct inspection, testing, commissioning and handover."
+    },
+    {
+      "title": "Support",
+      "detail": "Provide maintenance, technical assistance and AMC services."
+    }
+  ]
+}

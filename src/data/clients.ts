@@ -61,7 +61,7 @@ export const clientGroups: ClientGroup[] = [
   {
     id: "5",
     sector: "Petrochemicals sector",
-    names: ["Indian Petrochemicals Corpn. Ltd", "Relaiance", "Bayer ABS"],
+    names: ["Indian Petrochemicals Corpn. Ltd", "Reliance", "Bayer ABS"],
   },
   {
     id: "6",
@@ -151,6 +151,7 @@ export const consultantApprovals = [
   "Toyo Engineering",
   "UHDE India",
   "DCPL",
+  "NHPC",
   "Desin",
 ] as const;
 
@@ -158,12 +159,24 @@ export const customerHighlights = [
   "IOCL",
   "IPCL",
   "BPCL",
-  "RELIANCE",
+  "Reliance",
   "BHEL",
   "NTPC",
+  "L&T",
   "ABB",
   "GEB",
   "GSFC",
   "IFFCO",
-  "KRICHCO",
+  "KRIBHCO",
+  "LANCO",
+  "Tata Projects",
+  "GACL",
+  "GNFC",
+  "Adani Power",
+  "Alstom (Areva)",
+  "ANDRITZ Hydro",
+  "Voith Hydro",
+  "GE Vernova",
+  "Elecon (EPL)",
+  "MP Power"
 ] as const;

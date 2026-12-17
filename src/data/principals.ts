@@ -4,6 +4,41 @@ export type PrincipalRecord = {
   note?: string;
 };
 
+export const principalsBySystem = [
+  {
+    system: "Security and surveillance",
+    scope: "CCTV surveillance, access control, perimeter protection, fire alarms and intrusion detection.",
+    companies: ["Bosch Limited (Bosch Security Systems)", "Matrix Limited", "Prama Hikvision Pvt. Ltd.", "Pelco India Private Limited"],
+  },
+  {
+    system: "Plant communication · Public address",
+    scope: "Loudspeakers, central control exchanges, controller units, master control stations, call stations and field handset stations.",
+    companies: ["Bosch Limited (Bosch Security Systems)", "A Square Technosolution", "Phi Audiocom Systems Pvt. Ltd.", "DNH India Limited", "Prama Hikvision Pvt. Ltd."],
+  },
+  {
+    system: "Plant communication · EPABX",
+    scope: "Microprocessor-based exchanges, server-based IP EPABX systems and telephones.",
+    companies: ["Matrix Limited", "Coral Telecom Limited", "BPL Telecom Limited", "Alcatel Lucent India Limited"],
+  },
+  {
+    system: "Plant communication · Wireless radio",
+    scope: "Walkie-talkie systems.",
+    companies: ["Motorola", "Kenwood", "Coral Telecom"],
+  },
+  {
+    system: "Audio conferencing",
+    companies: ["Bosch Limited (Bosch Security Systems)", "Ahuja Private Limited"],
+  },
+  {
+    system: "Video conferencing",
+    companies: ["PeopleLink", "Poly Studio", "Logitech India"],
+  },
+  {
+    system: "Lighting systems",
+    companies: ["Philips India Ltd.", "GE Lighting"],
+  },
+];
+
 /** From o_p.htm and about.htm — presented as documented company relationships. */
 export const principals: PrincipalRecord[] = [
   {

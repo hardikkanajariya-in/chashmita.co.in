@@ -47,14 +47,11 @@ export const coreCapabilities = [
 
 /** Areas of operation from a_o.htm */
 export const areasOfOperation = [
-  "Electrical Systems",
-  "Lighting Systems",
-  "Communications Systems",
-  "Security and Surveillance CCTV Systems",
-  "Wireless Solutions",
-  "Perimeter Protection",
-  "Explosion-proof Products",
-  "Electronic Weighing Systems",
-  "Fire Alarm Systems",
-  "E-Governance Projects",
+  "Design and detailed engineering of electrical systems",
+  "Industrial lighting systems",
+  "Industrial electrical installations and turnkey projects",
+  "Industrial communication and CCTV security systems",
+  "Fire alarm and detection systems",
+  "Telephone systems",
+  "Audio and video conferencing",
 ] as const;

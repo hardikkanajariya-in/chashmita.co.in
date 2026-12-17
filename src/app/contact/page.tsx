@@ -1,7 +1,7 @@
 import { ContactEnquiryForm } from "@/components/contact/ContactEnquiryForm";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/ui/PageHero";
-import { contact } from "@/lib/site";
+import { contact, site } from "@/lib/site";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
@@ -17,7 +17,7 @@ export default function ContactPage() {
       <PageHero
         kicker="Contact"
         title="Office and enquiries"
-        description="Details verified from the published contact page of the prior website."
+        description="Contact our Vadodara office for project and service enquiries."
       />
       <section className="section-pad">
         <Container className="grid min-w-0 gap-12 lg:grid-cols-12 lg:gap-16">
@@ -35,14 +35,14 @@ export default function ContactPage() {
                 ))}
               </p>
               <div>
-                <p className="font-medium text-ink">Phone</p>
-                {contact.phoneDisplay.map((phone) => (
-                  <p key={phone}>{phone}</p>
+                <p className="font-medium text-ink">Office phone</p>
+                {contact.officePhones.map((phone) => (
+                  <a className="block underline" key={phone.href} href={phone.href}>{phone.display}</a>
                 ))}
               </div>
               <div>
                 <p className="font-medium text-ink">Fax</p>
-                <p>+91 {contact.fax}</p>
+                <p>{contact.fax}</p>
               </div>
               <div>
                 <p className="font-medium text-ink">Email</p>
@@ -56,6 +56,10 @@ export default function ContactPage() {
                   </a>
                 ))}
               </div>
+              <div>
+                <p className="font-medium text-ink">Website</p>
+                <a href={site.url} className="underline">www.chashmita.co.in</a>
+              </div>
             </address>
           </div>
           <div className="spec-card p-8 lg:col-span-7 lg:p-10">
@@ -63,9 +67,7 @@ export default function ContactPage() {
               Send an enquiry
             </h2>
             <p className="mt-2 text-sm text-muted">
-              This form opens your email client addressed to{" "}
-              {contact.emails[0]}, suitable for static hosting without a
-              backend.
+              Describe your project requirements or email {contact.emails[0]} directly.
             </p>
             <div className="mt-8">
               <ContactEnquiryForm />

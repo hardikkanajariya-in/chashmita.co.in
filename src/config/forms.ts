@@ -21,7 +21,6 @@ export const FORMS_CONFIG = {
   careerSubject: "New Career Application from Chashmita Engineers Website",
 
   // Email fallbacks
-  contactEmail: "info@chashmita.com",
   careersEmail: "jobs@chashmita.com",
 } as const;
 

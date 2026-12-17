@@ -1,0 +1,116 @@
+{
+  "heading": "Integrated Engineering, Communication & Security Solutions",
+  "intro": [
+    "M/s. Chashmita Engineers Pvt. Ltd. provides comprehensive engineering and system integration solutions for industrial, commercial, infrastructure and government projects.",
+    "With expertise in design, engineering, procurement, supply, installation, testing and commissioning, we deliver reliable and customized solutions to meet the specific technical and operational requirements of our clients.",
+    "Our core areas of expertise include CCTV Surveillance Systems, Access Control Systems, Public Address Systems, EPABX & Telecommunication Systems, and Audio-Video Conferencing Systems.",
+    "We focus on delivering quality products, efficient project execution, seamless system integration and dependable after-sales support, ensuring reliable performance throughout the project lifecycle."
+  ],
+  "systems": [
+    {
+      "title": "CCTV Surveillance & Security Systems",
+      "paragraphs": [
+        "We provide comprehensive CCTV surveillance solutions designed to enhance security, monitoring and operational visibility across industrial facilities, commercial establishments, infrastructure projects and government premises.",
+        "Our solutions incorporate modern surveillance technologies to enable continuous monitoring, centralized video management and effective security operations."
+      ],
+      "capabilities": [
+        "IP-based CCTV and Video Surveillance Systems.",
+        "Dome, Bullet, PTZ and specialized cameras.",
+        "Network Video Recorders (NVR) and Video Management Systems (VMS).",
+        "Centralized CCTV Monitoring and Control Rooms.",
+        "Video Storage and Recording Solutions.",
+        "Industrial and Outdoor Surveillance Systems.",
+        "Optical Fibre and Network Connectivity.",
+        "Integration with Access Control and other security systems."
+      ],
+      "applications": "Power Plants, Refineries, Manufacturing Industries, Mining Facilities, Government Infrastructure, Warehouses and Commercial Establishments.",
+      "id": "cctv"
+    },
+    {
+      "title": "Access Control & Security Management Systems (ACS)",
+      "paragraphs": [
+        "We offer integrated Access Control Systems (ACS) to manage, monitor and regulate entry and exit across offices, industrial facilities, restricted areas and critical infrastructure.",
+        "Our solutions help organizations strengthen physical security, control authorized access and maintain effective access monitoring through modern electronic security technologies."
+      ],
+      "capabilities": [
+        "Biometric Access Control Systems.",
+        "RFID and Smart Card-Based Access Systems.",
+        "Door Access Controllers and Readers.",
+        "Electromagnetic Locks and Electronic Door Hardware.",
+        "Turnstile and Boom Barrier Systems.",
+        "Centralized Access Management Software.",
+        "Employee and Visitor Access Management.",
+        "Integration with CCTV and other Security Systems."
+      ],
+      "applications": "Industrial Plants, Power Stations, Corporate Offices, Administrative Buildings, Data Centres, Government Facilities and Restricted Operational Areas.",
+      "id": "access-control"
+    },
+    {
+      "title": "Public Address & Emergency Communication Systems (PA System)",
+      "paragraphs": [
+        "We provide industrial Public Address (PA) and Emergency Communication Systems designed to facilitate clear, effective and reliable communication across large industrial premises and infrastructure facilities.",
+        "Our solutions support routine announcements, operational communication, emergency notifications and public information broadcasting, helping organizations maintain effective communication and improve emergency response coordination."
+      ],
+      "capabilities": [
+        "Industrial Public Address Systems.",
+        "Digital and Network-Based PA Systems.",
+        "PA Amplifiers and Control Equipment.",
+        "Indoor, Outdoor and Industrial Horn Speakers.",
+        "Paging Microphones and Announcement Consoles.",
+        "Zone-Wise Announcement Systems.",
+        "Emergency Voice Evacuation Systems, where specified.",
+        "Centralized PA Control and Monitoring.",
+        "Integration with Fire Alarm and Emergency Systems, where required."
+      ],
+      "applications": "Power Plants, Refineries, Petrochemical Complexes, Fertilizer Industries, Cement Plants, Manufacturing Facilities, Mining Projects and Infrastructure Installations.",
+      "id": "public-address"
+    },
+    {
+      "title": "EPABX & Industrial Telecommunication Systems",
+      "paragraphs": [
+        "We provide EPABX and industrial telecommunication solutions to establish reliable internal and external communication networks for industrial plants, corporate offices, administrative buildings and infrastructure projects.",
+        "Our solutions are designed to ensure efficient communication between departments, control rooms, operational areas and management offices through structured and integrated telephone communication networks."
+      ],
+      "capabilities": [
+        "Analog, Digital and IP-Based EPABX Systems.",
+        "IP-PBX and Telephone Exchange Solutions.",
+        "Digital and Analog Telephone Instruments.",
+        "Operator Consoles and Reception Systems.",
+        "Main Distribution Frames (MDF) and Junction Boxes.",
+        "Telephone Cabling and Distribution Networks.",
+        "Telephone Extension Planning and Configuration.",
+        "Industrial Telecommunication Infrastructure.",
+        "System Integration, Testing and Commissioning."
+      ],
+      "applications": "Power Generation Plants, Hydro Power Projects, Refineries, Industrial Complexes, Corporate Offices, Government Establishments and Infrastructure Projects.",
+      "id": "epabx"
+    },
+    {
+      "title": "Audio-Video Conferencing & Boardroom Solutions",
+      "paragraphs": [
+        "We provide professional Audio-Video Conferencing and integrated communication solutions for corporate boardrooms, conference halls, meeting rooms, training centres and institutional facilities.",
+        "Our solutions are designed to enhance collaboration, facilitate effective discussions and enable seamless communication between participants at different locations.",
+        "We undertake complete system planning, equipment supply, installation, integration, configuration, testing and commissioning to deliver efficient and user-friendly conferencing environments."
+      ],
+      "capabilities": [
+        "Digital Conference and Discussion Systems.",
+        "Chairman and Delegate Microphone Units.",
+        "Wireless and Wired Conference Systems.",
+        "Professional Audio and Video Conferencing Solutions.",
+        "PTZ and Conference Cameras.",
+        "Digital Audio Processors and Amplifiers.",
+        "Professional Speakers and Microphones.",
+        "Displays, Projectors and Interactive Screens.",
+        "Centralized Audio-Video Control Systems.",
+        "Conference Table Connectivity and Integration."
+      ],
+      "applications": "Corporate Boardrooms, Government Meeting Rooms, Power Plant Administrative Offices, Training Centres, Conference Halls, Educational Institutions and Institutional Facilities.",
+      "id": "conferencing"
+    }
+  ],
+  "commitment": [
+    "At Chashmita Engineers, we are committed to providing integrated and dependable engineering solutions through technical expertise, quality products and professional project execution.",
+    "From initial system design and engineering to procurement, installation, testing, commissioning and after-sales support, we strive to deliver solutions that meet our clients' technical specifications, operational requirements and project expectations.",
+    "M/s. Chashmita Engineers Pvt. Ltd. – Your Trusted Partner for Industrial Communication, Security and Integrated Engineering Solutions."
+  ]
+}

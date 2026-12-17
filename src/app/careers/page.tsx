@@ -4,6 +4,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { createPageMetadata } from "@/lib/metadata";
 import { CareersApplicationForm } from "@/components/careers/CareersApplicationForm";
 import { FORMS_CONFIG } from "@/config/forms";
+import { contact } from "@/lib/site";
 
 export const metadata = createPageMetadata({
   title: "Careers",
@@ -101,7 +102,7 @@ export default function CareersPage() {
                       </li>
                       <li className="flex items-center gap-2">
                         <span className="text-accent font-bold">✓</span>
-                        <span>Philips & Bosch Certified Commissioning Teams</span>
+                        <span>Philips- and Bosch-trained service engineers</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <span className="text-accent font-bold">✓</span>
@@ -132,8 +133,7 @@ export default function CareersPage() {
                     {FORMS_CONFIG.careersEmail}
                   </a>
                   <p className="mt-3 font-outlier text-xs text-muted">
-                    Registered Office: 403-B Alkapuri Arcade, R.C. Dutt Road,
-                    Vadodara - 390 005
+                    Corporate office: {contact.lines.join(" ")}
                   </p>
                 </div>
               </Reveal>

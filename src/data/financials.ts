@@ -20,3 +20,25 @@ export const financialsData = {
   },
 } as const;
 
+export type FinancialsData = {
+  year: string;
+  turnoverWords: string;
+  turnoverNumeric: string;
+  turnoverInCrores: string;
+  ratingAgency: string;
+  ratingTitle: string;
+  ratingCode: string;
+  ratingAssessment: string;
+  ratingAwardDate: string;
+  ratingValidTill: string;
+  ratingScheme: string;
+  certificatePdfUrl: string;
+  certificateFileName: string;
+  incorporationDetails: {
+    regDate: string;
+    regAct: string;
+    state: string;
+    city: string;
+  };
+};
+

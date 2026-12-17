@@ -1,6 +1,7 @@
+import profile from "@/data/profile.json";
 import Link from "next/link";
-import { companyIntro, strengths } from "@/data/company";
-import { corporateIdentity, udyogRattanAward } from "@/data/certifications";
+import { companyIntro, corporateRecords, strengths } from "@/data/company";
+import { corporateIdentity } from "@/data/certifications";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/motion/Reveal";
@@ -25,7 +26,7 @@ export default function AboutPage() {
       {/* Metric Highlights Strip */}
       <section className="border-b border-ink bg-paper-2 py-6">
         <Container>
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-8">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-8">
             <div>
               <span className="font-outlier text-xs uppercase tracking-wider text-muted">
                 Group Inception
@@ -40,14 +41,6 @@ export default function AboutPage() {
               </span>
               <p className="mt-1 font-display text-2xl font-bold text-ink">
                 Sept {companyIntro.established}
-              </p>
-            </div>
-            <div>
-              <span className="font-outlier text-xs uppercase tracking-wider text-muted">
-                Governing Law
-              </span>
-              <p className="mt-1 font-display text-2xl font-bold text-ink">
-                Companies Act &apos;56
               </p>
             </div>
             <div>
@@ -68,20 +61,12 @@ export default function AboutPage() {
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
             {/* Left: Detailed Corporate Narrative */}
             <div className="min-w-0 lg:col-span-7 space-y-6 text-base leading-relaxed text-muted">
-              <Reveal>
-                <span className="font-outlier text-xs uppercase tracking-widest text-accent">
-                  Founding History & Turnkey Role
-                </span>
-                <h2 className="mt-2 font-display text-2xl text-ink sm:text-3xl">
-                  Pioneering Turnkey Engineering Capabilities
-                </h2>
-              </Reveal>
-
-              {companyIntro.paragraphs.map((paragraph, index) => (
-                <Reveal key={index} delay={index * 50}>
-                  <p className="text-sm sm:text-base leading-relaxed text-muted">
-                    {paragraph}
-                  </p>
+              {profile.map((section) => (
+                <Reveal key={section.title}>
+                  <h2 className="font-display text-2xl text-ink sm:text-3xl">{section.title}</h2>
+                  {section.paragraphs.map((paragraph) => (
+                    <p key={paragraph} className="mt-4 text-sm leading-relaxed text-muted sm:text-base">{paragraph}</p>
+                  ))}
                 </Reveal>
               ))}
             </div>
@@ -148,9 +133,20 @@ export default function AboutPage() {
                 </div>
               </Reveal>
 
-              {/* Fast Links to Accreditations & Financials */}
+              {/* Accreditations */}
+              <section className="border border-rule bg-paper p-6">
+                <h2 className="font-display text-xl">Banker and registrations</h2>
+                <dl className="mt-4 divide-y divide-rule">
+                  {corporateRecords.map(([label, value]) => (
+                    <div key={label} className="py-3">
+                      <dt className="text-sm text-muted">{label}</dt>
+                      <dd className="break-words font-medium">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </section>
               <Reveal delay={200}>
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid">
                   <Link
                     href="/certifications/"
                     className="spec-card p-4 text-left transition-all hover:border-accent"
@@ -160,17 +156,6 @@ export default function AboutPage() {
                     </span>
                     <span className="mt-1 block font-display text-sm font-bold text-ink">
                       ISO & Awards
-                    </span>
-                  </Link>
-                  <Link
-                    href="/financials/"
-                    className="spec-card p-4 text-left transition-all hover:border-accent"
-                  >
-                    <span className="block font-outlier text-xs text-accent">
-                      GOVERNANCE →
-                    </span>
-                    <span className="mt-1 block font-display text-sm font-bold text-ink">
-                      CRISIL & Turnover
                     </span>
                   </Link>
                 </div>

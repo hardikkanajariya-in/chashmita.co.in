@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { coreCapabilities } from "@/data/services";
+import home from "@/data/home-content.json";
 import { mainNav } from "@/data/navigation";
 import { contact, site } from "@/lib/site";
 import { Container } from "@/components/ui/Container";
@@ -26,7 +26,7 @@ export function Footer() {
               Est. {site.established}
             </span>
             <span className="border border-paper/15 bg-paper/5 px-2.5 py-1">
-              Philips-Trained Engineers
+              Bosch-Trained Service Engineers
             </span>
           </div>
         </div>
@@ -71,7 +71,7 @@ export function Footer() {
               Capabilities
             </p>
             <ul className="mt-4 space-y-2.5 text-sm">
-              {coreCapabilities.slice(0, 6).map((cap) => (
+              {home.services.map((cap) => (
                 <li key={cap.title}>
                   <Link
                     href="/services/"
@@ -104,15 +104,15 @@ export function Footer() {
               </p>
               <div className="space-y-1">
                 <span className="block font-outlier text-xs uppercase tracking-wider text-paper/50">
-                  Telephone
+                  Office phone
                 </span>
-                {contact.phoneDisplay.map((p) => (
+                {contact.officePhones.map((phone) => (
                   <a
-                    key={p}
-                    href={`tel:${p.replace(/\s|\+/g, "")}`}
+                    key={phone.href}
+                    href={phone.href}
                     className="block font-outlier text-paper/85 underline decoration-paper/25 underline-offset-[0.2em] transition-[color,text-decoration-color] duration-[var(--dur-short)] hover:text-paper hover:decoration-accent"
                   >
-                    {p}
+                    {phone.display}
                   </a>
                 ))}
               </div>
